@@ -1,6 +1,6 @@
 # AIxploria AI Companies Scraper (CSV, JSON & Excel)
 
-A production-grade Python web scraping pipeline that extracts AI tools and companies listed on [AIxploria Ultimate List](https://www.aixploria.com/en/ultimate-list-ai/) directly into **CSV**, **JSON**, and **Excel (.xlsx)** formats.
+Python web scraping pipeline that extracts AI tools and companies listed on [AIxploria Ultimate List](https://www.aixploria.com/en/ultimate-list-ai/) directly into **CSV**, **JSON**, and **Excel (.xlsx)** formats.
 
 ---
 
